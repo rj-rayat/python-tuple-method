@@ -1,0 +1,5 @@
+booklist = ("Inferno", "Simble", "Vinci")
+countBook = booklist.count("Inferno")
+print(countBook)
+indexOfInferno = booklist.index("Inferno")
+print(indexOfInferno)
